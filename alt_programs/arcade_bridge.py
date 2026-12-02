@@ -1,4 +1,4 @@
-# On the Pi 3, /usr/local/bin/arcade_bridge.py
+# On the Pi 3, save this as /usr/local/bin/arcade_bridge.py
 #!/usr/bin/env python3
 import time, serial
 from evdev import UInput, AbsInfo, ecodes as e
@@ -15,7 +15,7 @@ KEYBOARD_MAP = {   # MAME-style defaults
     "B1": e.KEY_LEFTCTRL, "B2": e.KEY_LEFTALT, "B3": e.KEY_SPACE, "B4": e.KEY_LEFTSHIFT,
     "START": e.KEY_1, "COIN": e.KEY_5,
 }
-PAD_MAP = {
+PAD_MAP = {    # But this is the one we're using
     "B1": e.BTN_SOUTH, "B2": e.BTN_EAST, "B3": e.BTN_WEST, "B4": e.BTN_NORTH,
     "START": e.BTN_START, "COIN": e.BTN_SELECT,
 }
@@ -73,7 +73,7 @@ def main():
             except ValueError:
                 pass
         elif now - last_rx > TIMEOUT_S:
-            apply(0)          # fail-safe: no stuck buttons if the link drops
+            apply(0)
 
 if __name__ == "__main__":
     main()
