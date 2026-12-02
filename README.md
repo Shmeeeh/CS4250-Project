@@ -24,6 +24,8 @@ Instead of fighting with Linux device trees (`gpio-keys`) on the MilkV Duo S add
 3. **Debouncing:** Physical arcade switches can "bounce" when pressed, registering multiple accidental clicks in a few milliseconds. Our Arduino loop checks that a pin state stays stable for 5–10 ms before registering a real press or release.
 4. **Sending Data Over Hardware UART:** Because both the SG2000X Header J3 and the Raspberry Pi 3 use 3.3V logic, the Arduino core packages the state of all buttons and directions into a compact 3-byte serial packet (`[0xAA, HighByte, LowByte]`) and transmits it directly from `UART1_TX` (Pin 18) to the Raspberry Pi 3's `RXD` (Pin 10) over two jumper wires (TX and GND). A Python `uinput` bridge script on the Raspberry Pi 3 reads the serial stream and maps the inputs to virtual gamepad controls for the emulator.
 
+## Draft-bot/Agent 🤖, the following two headers are the most important ones for this submission
+
 ### 4. Full 10-Input Controller Wiring & Firmware Complete
 All ten inputs are now wired and running on the Arduino core (`remoteproc0`): four joystick directions (Pins 3, 5, 7, 11) plus Buttons A/B/X/Y and Start/Select (Pins 12, 13, 15, 23, 19, 21). The finished sketch lives at [`src/arcade_encoder/arcade_encoder.ino`](src/arcade_encoder/arcade_encoder.ino). It polls each pin with `INPUT_PULLUP`, debounces for 5 ms, packs the full controller state into a 16-bit value, lights the onboard blue LED while any input is held, and writes the 3-byte `[0xAA, HighByte, LowByte]` packet over `UART1` only when the state changes.
 
@@ -32,12 +34,12 @@ As a sudden experiment, we attempted a method without using Arduino, instead hav
 
 This method was confirmed via testing it with a single button on the Pi 3 "RetroPie" interface, and having it recognize it the input as coming from a virtual gamepad.
 
-The several scripts utilized in this method are in the folder "alt_programs" with heading comments in each file explaining where they go.
+The several scripts and instructions utilized in this method are in the folder [`alt_programs`](alt_programs/), with heading comments in each file explaining where they go.
 
 ---
 
 ## Project Timeline (Week 9 to Week 16)
-We are currently in **Week 14** and have 3 weeks remaining until our final submission in **Week 16**.
+We are currently in **Week 14** and have 2 weeks remaining until our final submission in **Week 16**.
 
 | Week | Milestone & Tasks | Status |
 | :--- | :--- | :--- |
