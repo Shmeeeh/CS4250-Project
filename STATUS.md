@@ -1,4 +1,4 @@
-## Week 13 Status Update (HW 10, report) (Current)
+## Week 14 Status Update (HW 10, report) (Current)
 
 ### Current Status
 We are currently in Week 14 and remain on schedule to finish by Week 16. This week we finished wiring the entire control panel and completed the full 10-input firmware, so every joystick direction and arcade button now feeds into the UART controller stream.
