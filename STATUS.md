@@ -1,4 +1,14 @@
-## Week 11 Status Update (HW 09, report) (Current)
+## Week 13 Status Update (HW 10, report) (Current)
+
+### Current Status
+We are currently in Week 13 and remain on schedule to finish by Week 16. This week we finished wiring the entire control panel and completed the full 10-input firmware, so every joystick direction and arcade button now feeds into the UART controller stream.
+
+### What We Accomplished This Week
+- **Wired the Remaining Arcade Buttons:** Finished wiring Buttons A, B, X, Y, Start, and Select to Header J3 Pins 12, 13, 15, 23, 19, and 21, joining the four joystick directions already on Pins 3, 5, 7, and 11. All switches share the ground rail and use the internal pull-ups.
+- **Completed the Full 10-Input UART Sketch (`src/arcade_encoder/arcade_encoder.ino`):** Replaced the single-direction test code with the final encoder firmware. It polls all 10 `INPUT_PULLUP` pins, debounces each input for 5 ms, packs the controller state into a 16-bit value, and sends a 3-byte `[0xAA, HighByte, LowByte]` packet over `UART1` (Pin 18) only when the state changes.
+- **Added Onboard Status Feedback:** The sketch flashes the onboard blue LED three times at boot to confirm the 10-input firmware started on `remoteproc0`, then holds the LED on whenever any button or joystick direction is pressed, making it easy to confirm wiring without a serial monitor.
+
+## Week 11 Status Update (HW 09, report)
 
 ### Current Status
 We are currently in Week 11 and remain on schedule to finish by Week 16. This week we finalized our board-to-board communication architecture, resolved a hardware GPIO conflict on the Milk-V Duo S, and wired and verified all four directions of the arcade joystick on the Arduino core (`remoteproc0`).
