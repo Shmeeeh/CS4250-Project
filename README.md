@@ -27,10 +27,17 @@ Instead of fighting with Linux device trees (`gpio-keys`) on the MilkV Duo S add
 ### 4. Full 10-Input Controller Wiring & Firmware Complete
 All ten inputs are now wired and running on the Arduino core (`remoteproc0`): four joystick directions (Pins 3, 5, 7, 11) plus Buttons A/B/X/Y and Start/Select (Pins 12, 13, 15, 23, 19, 21). The finished sketch lives at [`src/arcade_encoder/arcade_encoder.ino`](src/arcade_encoder/arcade_encoder.ino). It polls each pin with `INPUT_PULLUP`, debounces for 5 ms, packs the full controller state into a 16-bit value, lights the onboard blue LED while any input is held, and writes the 3-byte `[0xAA, HighByte, LowByte]` packet over `UART1` only when the state changes.
 
+### 5. Alternative Last-Minute Method
+As a sudden experiment, we attempted a method without using Arduino, instead having the Linux core on the Duo S directly send an emulation of a virtual gamepad over USB-C to the Pi 3. Amazingly, this worked! With two possible methods, we feel assured that we can test them both fully and utilize the one with the best performance.
+
+This method was confirmed via testing it with a single button on the Pi 3 "RetroPie" interface, and having it recognize it the input as coming from a virtual gamepad.
+
+The several scripts utilized in this method are in the folder "alt_programs" with heading comments in each file explaining where they go.
+
 ---
 
 ## Project Timeline (Week 9 to Week 16)
-We are currently in **Week 13** and have 3 weeks remaining until our final submission in **Week 16**.
+We are currently in **Week 14** and have 3 weeks remaining until our final submission in **Week 16**.
 
 | Week | Milestone & Tasks | Status |
 | :--- | :--- | :--- |
@@ -39,8 +46,8 @@ We are currently in **Week 13** and have 3 weeks remaining until our final submi
 | **Week 10** | Wire all Thunderstick joystick directions and arcade buttons to the SG2000X GPIO header and write the full polling + debouncing Arduino code. | ✅ Completed |
 | **Week 11** | Set up the Raspberry Pi 3 with the game emulator OS and verify HDMI video and speaker audio output on our monitor. | ✅ Completed |
 | **Week 12** | Connect the SG2000X to the Raspberry Pi 3 over UART and configure the input so button presses on the SG2000X are recognized by the Raspberry Pi. | ✅ Completed |
-| **Week 13 (Current)** | Measure the monitor, speakers, and control layout, then cut and assemble the cardboard DIY arcade cabinet frame. | 🔄 In Progress |
-| **Week 14** | Mount the joystick, buttons, SG2000X, Raspberry Pi 3, and monitor inside the cardboard cabinet and organize internal wiring. | 📅 Planned |
+| **Week 13** | Measure the monitor, speakers, and control layout, then cut and assemble the cardboard DIY arcade cabinet frame. | ✅ Completed |
+| **Week 14 (Current)** | Mount the joystick, buttons, SG2000X, Raspberry Pi 3, and monitor inside the cardboard cabinet and organize internal wiring. | 🔄 In Progress |
 | **Week 15** | Full system testing: playtest arcade games, fix any button lag or loose wires, and reinforce the cardboard frame where needed. | 📅 Planned |
 | **Week 16 (Final Due Date)** | Final code cleanup, update all repository documentation, record demo/prepare final presentation, and submit project. | 📅 Planned |
 
