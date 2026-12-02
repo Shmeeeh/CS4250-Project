@@ -1,0 +1,12 @@
+## Start code on duos
+
+echo none | sudo tee /sys/class/leds/blue/trigger
+echo 0 | sudo tee /sys/class/leds/blue/brightness
+echo stop | sudo tee /sys/class/remoteproc/remoteproc0/state 2>/dev/null || true
+sudo cp /tmp/arcade_encoder.elf /lib/firmware/arcade_encoder.elf
+echo arcade_encoder.elf | sudo tee /sys/class/remoteproc/remoteproc0/firmware
+echo start | sudo tee /sys/class/remoteproc/remoteproc0/state
+cat /sys/class/remoteproc/remoteproc0/state
+
+verification: 
+the terminal prints running, and the onboard blue LED flashes quickly 3 times and then stays OFF.
