@@ -1,0 +1,13 @@
+My Wiring
+
+Buttons	  Wirecolor	  Pin
+Up	      Green	      3
+Down	    Purple	    5
+Left	    Blue	      7
+Right	    Green	      11
+A	        Red        	12
+B	        White	      13
+X	        Blue	      15
+Y        	Yellow	    23
+Start	    Orange	    19
+Select   	Grey	      21
