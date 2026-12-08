@@ -1,4 +1,13 @@
-## Week 14 Status Update (HW 10, report) (Current)
+## Week 15 Status Update (HW 11, report) (Current)
+
+### Current Status
+The project is complete! (mostly) All buttons are fully functional and housed inside of the frame, the Pi 3 is running games and recognizing the buttons through the Duo S. Now, we will ensue more tests with different games and find one that runs smoothly.
+
+### What We Accomplished This Week
+- **Fully assembled the project:** Buttons are housed, wires are connected.
+- **Successful full-board testing:** The first test with every joystick direction and button wired and enabled worked!
+
+## Week 14 Status Update (HW 10, report)
 
 ### Current Status
 We are currently in Week 14 and remain on schedule to finish by Week 16. This week we finished wiring the entire control panel and completed the full 10-input firmware, so every joystick direction and arcade button now feeds into the UART controller stream. Later this same week, we finished the input system and assembled a cardboard enclosure for the input devices! With this done, we are essentially one single step away from finishing our project: That being wiring, which itself is being planned.
