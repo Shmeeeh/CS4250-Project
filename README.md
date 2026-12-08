@@ -50,9 +50,9 @@ We are currently in **Week 14** and have 2 weeks remaining until our final submi
 | **Week 11** | Set up the Raspberry Pi 3 with the game emulator OS and verify HDMI video and speaker audio output on our monitor. | ✅ Completed |
 | **Week 12** | Connect the SG2000X to the Raspberry Pi 3 over UART and configure the input so button presses on the SG2000X are recognized by the Raspberry Pi. | ✅ Completed |
 | **Week 13** | Measure the monitor, speakers, and control layout, then cut and assemble the cardboard DIY arcade cabinet frame. | ✅ Completed |
-| **Week 14 (Current)** | Mount the joystick, buttons, SG2000X, Raspberry Pi 3, and monitor inside the cardboard cabinet and organize internal wiring. | 🔄 In Progress |
-| **Week 15** | Full system testing: playtest arcade games, fix any button lag or loose wires, and reinforce the cardboard frame where needed. | 📅 Planned |
-| **Week 16 (Final Due Date)** | Final code cleanup, update all repository documentation, record demo/prepare final presentation, and submit project. | 📅 Planned |
+| **Week 14 ** | Mount the joystick, buttons, SG2000X, Raspberry Pi 3, and monitor inside the cardboard cabinet and organize internal wiring. | ✅ Completed |
+| **Week 15 (Current)** | Full system testing: playtest arcade games, fix any button lag or loose wires, and reinforce the cardboard frame where needed. | ✅ Completed |
+| **Week 16 (Final Due Date)** | Final code cleanup, update all repository documentation, record demo/prepare final presentation, and submit project. | 🔄 In Progress |
 
 
 
