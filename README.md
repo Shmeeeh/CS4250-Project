@@ -1,5 +1,6 @@
 # Mini-Arcade Cabinet — Project Overview & Timeline
 
+## Finished
 ## What We Are Building
 Our goal is to build a working tabletop mini-arcade cabinet with a monitor display, speakers, and physical arcade controls (a joystick and buttons) that can play classic arcade and console games.
 
@@ -52,7 +53,7 @@ We are currently in **Week 14** and have 2 weeks remaining until our final submi
 | **Week 13** | Measure the monitor, speakers, and control layout, then cut and assemble the cardboard DIY arcade cabinet frame. | ✅ Completed |
 | **Week 14 ** | Mount the joystick, buttons, SG2000X, Raspberry Pi 3, and monitor inside the cardboard cabinet and organize internal wiring. | ✅ Completed |
 | **Week 15 (Current)** | Full system testing: playtest arcade games, fix any button lag or loose wires, and reinforce the cardboard frame where needed. | ✅ Completed |
-| **Week 16 (Final Due Date)** | Final code cleanup, update all repository documentation, record demo/prepare final presentation, and submit project. | 🔄 In Progress |
+| **Week 16 (Final Due Date)** | Final code cleanup, update all repository documentation, record demo/prepare final presentation, and submit project. | ✅ Completed |
 
 
 
