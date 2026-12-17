@@ -1,4 +1,13 @@
-## Week 15 Status Update (HW 11, report) (Current)
+## Week 16 Status Update (HW 11, report) (Final Week, Current!)
+
+### Current Status
+The project is finished, just finishing up our presentation and documentation to present to the class!
+
+### What We Accomplished This Week
+- **Tested thoroughly with more games**
+- **Created our slideshow**
+
+## Week 15 Status Update (HW 11, report) 
 
 ### Current Status
 The project is complete! (mostly) All buttons are fully functional and housed inside of the frame, the Pi 3 is running games and recognizing the buttons through the Duo S. Now, we will ensue more tests with different games and find one that runs smoothly.
